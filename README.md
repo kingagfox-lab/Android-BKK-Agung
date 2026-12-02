@@ -16,4 +16,4 @@ Aplikasi Android berbasis **Kotlin** yang terintegrasi dengan portal informasi/l
 ## Cara Menjalankan Proyek
 1. Clone repository ini ke komputer lokal:
    ```bash
-   git clone [https://github.com/kingagfox-lab/Android-BKK-Agung.git](https://github.com/kingagfox-lab/Android-BKK-Agung.git)
+   git clone [https://github.com/kingagfox-lab/Android-BKK-Agung.git]
